@@ -198,7 +198,7 @@ def panel_a(ax, df):
             ax.text(0.98, 0.98, QUADRANTS["TR"], ha="right", va="top", **q),
             ax.text(0.02, 0.02, QUADRANTS["BL"], ha="left", va="bottom", **q),
             ax.text(0.98, 0.02, QUADRANTS["BR"], ha="right", va="bottom", **q)]
-    ax.set_xlabel("Layer 2: log$_{10}$(Fréchet distance)")
+    ax.set_xlabel("Layer 2: log$_{10}$(squared Fréchet distance)")
     ax.set_ylabel("Layer 1: ablation Δacc (symlog)")
     ax.xaxis.set_major_locator(mticker.MultipleLocator(1))
     ax.xaxis.set_major_formatter(mticker.FuncFormatter(

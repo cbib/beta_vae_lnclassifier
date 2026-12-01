@@ -53,7 +53,7 @@ def draw(ax_a, ax_b, df):
     ax_a.bar(x, df["mean_term"], width=0.7, color=MEAN_COLOR, label="Mean term")
     ax_a.bar(x, df["cov_term"], width=0.7, bottom=df["mean_term"], color=COV_COLOR,
              label="Covariance term")
-    ax_a.set_ylabel("Fréchet distance")
+    ax_a.set_ylabel("Squared Fréchet distance")
     ax_a.legend(loc="upper right", handlelength=1, ncols=2)
     ax_b.bar(x, df["mean_align"], width=0.7, color=ALIGN_COLOR)
     ax_b.errorbar(x, df["mean_align"], yerr=df["std_align"], fmt="none", ecolor=style.INK,
