@@ -48,4 +48,4 @@ Orthrus*
 rnasamba*
 gencode_release_index/
 audit_*/
-pipeline_audit/
+pipeline_audit/*.zip

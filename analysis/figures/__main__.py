@@ -14,7 +14,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 
-from . import benchmark_supplement, benchmark_table, dataset_composition, frechet, patching, ablations, latent_probing, interpretability_main, style  # noqa: E402
+from . import benchmark_supplement, benchmark_table, dataset_composition, frechet, patching, ablations, latent_probing, interpretability_main, paper_numbers, style  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -70,6 +70,9 @@ FIGURES = {"benchmark_table": _benchmark_table, "benchmark_supplement": _benchma
            "latent_probing": _latent_probing, "interpretability_main": _interpretability_main}
 
 
+NEEDS_NUMBERS = {"frechet", "patching", "ablations", "latent_probing", "interpretability_main"}
+
+
 def sha256(path):
     h = hashlib.sha256()
     with open(path, "rb") as f:
@@ -116,6 +119,13 @@ def main(argv=None):
     p.add_argument("--out", required=True)
     p.add_argument("--only", nargs="+", choices=sorted(FIGURES), help="default: all figures")
     a = p.parse_args(argv)
+    if a.exp_dir and set(a.only or FIGURES) & NEEDS_NUMBERS:
+        try:
+            numbers, inputs = paper_numbers.build(a.exp_dir, a.release)
+        except (FileNotFoundError, ValueError) as e:
+            sys.exit(f"paper_numbers: {e}")
+        path = paper_numbers.write(numbers, a.out)
+        record(a.out, a.release, "paper_numbers", inputs, [path])
     for name in a.only or FIGURES:
         try:
             inputs, outputs = FIGURES[name](a)

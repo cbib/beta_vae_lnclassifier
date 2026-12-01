@@ -21,8 +21,8 @@ BLOCK_LABELS = {"nonb": "NonB", "te": "REP", "nonb2": "NonB2"}
 JOINT_COLOR, NULL_COLOR, LOGIT_COLOR = "#a34c32", "#8a8478", "#4a6fa5"
 FD_DIVIDER, ABL_DIVIDER = 5.0, 0.003
 LABEL_MIN_ABL, LABEL_MIN_SYM = 0.001, 0.05  # a point is labelled above either threshold
-QUADRANTS = {"TL": "data signal\nnot used", "TR": "detected by\nboth layers",
-             "BL": "neither layer", "BR": "model-dependent\n(not by Fréchet)"}
+QUADRANTS = {"TL": "model-dependent\n(not by Fréchet)", "TR": "detected by\nboth layers",
+             "BL": "neither layer", "BR": "data signal\nnot used"}
 SMALL = 5.5  # annotation size, pt
 BUBBLE = 170  # scatter area in pt^2 at symmetry 1.0
 
