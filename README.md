@@ -154,10 +154,9 @@ Processed datasets (CD-HIT filtered FASTA files, REP/NonB/NonB2 feature CSVs,
 biotype annotation CSVs, and gene-grouped train/val/test split manifests) are
 deposited on Zenodo:
 
-> **Zenodo DOI: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18849718.svg)](https://doi.org/10.5281/zenodo.18849718)**
+> **Zenodo DOI: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25232416.svg)](https://doi.org/10.5281/zenodo.25232416)**
 
-The linked deposit predates the gene-grouped splits and the NonB2 features;
-a new DOI covering both will be added here at publication.
+The record also holds the trained models, extracted representations and result files; its `README.md` describes every archive.
 
 ### Download and setup
 
@@ -353,14 +352,13 @@ pip install -e triframe          # inside the beta_lncrna environment
 
 ## Citation
 
-Citation details will be added once the associated manuscript is available.
+If you use this code or the data, please cite the paper and the Zenodo records. GitHub's "Cite this repository" button gives the software citation from `CITATION.cff`.
 
 ```bibtex
-@article{[citekey],
-  title   = {[Title]},
-  author  = {[Authors]},
-  journal = {[Journal]},
-  year    = {[Year]},
-  doi     = {[DOI]}
+@article{georges2026triframe,
+  title   = {triframe: an interpretable AI framework for identifying the features that shape genomic predictions},
+  author  = {Georges, Mika{\"e}l and Garcia-Ruano, Daniel and Mohanty, Saswat K. and Makova, Kateryna D. and Chalopin, Domitille and Nikolski, Macha},
+  journal = {placeholder},
+  year    = {placeholder}
 }
 ```
