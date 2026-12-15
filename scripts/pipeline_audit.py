@@ -19,7 +19,7 @@ Stages (each prints PASS / WARN / FAIL lines; exit code 1 if any FAIL):
 Usage:
   python scripts/pipeline_audit.py --config configs/beta_vae_subgroup_base_g49.json \
       [--exp_root .] [--benchmark_dir gencode_v49_experiments/benchmark_comparison] \
-      [--raw_nonb2 data/nonb2_te_raw/nonb2_features_v49_fixed.csv] \
+      [--raw_nonb2 data/nonb2_te_raw/nonb2_features_v49.csv] \
       [--stages config,split,features,leakage,scalers,model,layers] [--out audit_g49] \
       [--path_map OLD=NEW ...]
 --path_map rewrites OLD to NEW (plain substring) in every path the audit reads from the config,
