@@ -3,6 +3,7 @@ message: If you use this software, please cite it using the metadata below.
 type: software
 title: "β-LNC: a β-VAE classifier of lncRNA and mRNA transcripts from locus-derived features"
 version: 3.0.0
+doi: 10.5281/zenodo.18833346
 license: MIT
 repository-code: https://github.com/cbib/beta_vae_lnclassifier
 authors:

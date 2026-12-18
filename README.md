@@ -2,9 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18833346.svg)](https://doi.org/10.5281/zenodo.18833346)
 
-Training and analysis code for β-VAE-based lncRNA classification, as described in:
-
-*[citation pending — see [Citation](#citation) below]*
+Training and analysis code for β-VAE-based lncRNA classification, the case study of the paper "triframe: an interpretable AI framework for identifying the features that shape genomic predictions". The interpretability analyses use [triframe](https://github.com/cbib/triframe).
 
 ---
 
@@ -355,10 +353,16 @@ pip install -e triframe          # inside the beta_lncrna environment
 If you use this code or the data, please cite the paper and the Zenodo records. GitHub's "Cite this repository" button gives the software citation from `CITATION.cff`.
 
 ```bibtex
-@article{georges2026triframe,
-  title   = {triframe: an interpretable AI framework for identifying the features that shape genomic predictions},
-  author  = {Georges, Mika{\"e}l and Garcia-Ruano, Daniel and Mohanty, Saswat K. and Makova, Kateryna D. and Chalopin, Domitille and Nikolski, Macha},
-  journal = {placeholder},
-  year    = {placeholder}
+@misc{georges2026triframe,
+  title  = {triframe: an interpretable AI framework for identifying the features that shape genomic predictions},
+  author = {Georges, Mika{\"e}l and Garcia-Ruano, Daniel and Mohanty, Saswat K. and Makova, Kateryna D. and Chalopin, Domitille and Nikolski, Macha},
+  year   = {2026},
+  note   = {Submitted to Bioinformatics}
 }
 ```
+
+Zenodo records:
+
+- This code: [10.5281/zenodo.18833346](https://doi.org/10.5281/zenodo.18833346) (all versions); v3.0.0, [10.5281/zenodo.25381026](https://doi.org/10.5281/zenodo.25381026)
+- triframe v0.1.0: [10.5281/zenodo.25333172](https://doi.org/10.5281/zenodo.25333172)
+- Data, models and results: [10.5281/zenodo.25232416](https://doi.org/10.5281/zenodo.25232416)
